@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Allow: /login
+Allow: /registro
+Disallow: /centros
+Disallow: /citas
+Disallow: /calendario
+Disallow: /perfil
+Disallow: /admin

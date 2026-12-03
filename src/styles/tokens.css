@@ -1,0 +1,142 @@
+/*
+ * Design tokens — SaludCitas
+ * Estética sobria sanitaria: azul clínico + verde salvia + amplios espacios en blanco.
+ *
+ * Breakpoints de referencia (usar en media queries):
+ * - sm: 480px  (móvil grande)
+ * - md: 768px  (tablet / cambio de menú móvil a escritorio)
+ * - lg: 1024px (portátil)
+ * - xl: 1280px (escritorio amplio)
+ */
+
+:root {
+  /* Paleta primaria — azul clínico */
+  --color-primary: #1e5f74;
+  --color-primary-hover: #174c5d;
+  --color-primary-active: #123c4a;
+  --color-primary-soft: #e7f1f4;
+  --color-primary-border: #b8d4dd;
+
+  /* Paleta secundaria — verde salvia */
+  --color-secondary: #4a7c6b;
+  --color-secondary-hover: #3c6658;
+  --color-secondary-soft: #eaf3ef;
+  --color-secondary-border: #bcd6cb;
+
+  /* Superficies y fondos */
+  --color-bg: #f6f8f9;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #f0f4f5;
+  --color-surface-muted: #e5ecef;
+
+  /* Texto (contraste >= 4.5:1 sobre blanco y --color-bg) */
+  --color-text: #16242b;
+  --color-text-secondary: #425560;
+  --color-text-muted: #5c707b;
+  --color-text-inverse: #ffffff;
+
+  /* Bordes */
+  --color-border: #d5dfe4;
+  --color-border-strong: #b4c4cc;
+
+  /* Semánticos */
+  --color-success: #256d53;
+  --color-success-bg: #e8f5ef;
+  --color-success-border: #b2dcc8;
+
+  --color-warning: #8f5b00;
+  --color-warning-bg: #fef5e5;
+  --color-warning-border: #f2d29b;
+
+  --color-danger: #b42318;
+  --color-danger-hover: #911b12;
+  --color-danger-bg: #fef0ef;
+  --color-danger-border: #f5c2be;
+
+  --color-info: #1d5b82;
+  --color-info-bg: #eaf3f9;
+  --color-info-border: #b8d4e8;
+
+  /* Estados de franjas horarias (calendario) */
+  --color-slot-free-bg: #eaf5f0;
+  --color-slot-free-text: #1e5b45;
+  --color-slot-free-border: #a8d5c2;
+
+  --color-slot-occupied-bg: #f1f4f6;
+  --color-slot-occupied-text: #566872;
+  --color-slot-occupied-border: #d0dae0;
+
+  --color-slot-mine-bg: #e5f0f5;
+  --color-slot-mine-text: #154b5e;
+  --color-slot-mine-border: #8ebdd0;
+
+  --color-slot-past-bg: #f7f9fa;
+  --color-slot-past-text: #72838d;
+  --color-slot-past-border: #e1e8ec;
+
+  /* Overlay y foco */
+  --color-overlay: rgba(22, 36, 43, 0.52);
+  --color-focus-ring: #1e5f74;
+
+  /* Tipografía */
+  --font-sans:
+    'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
+    sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --text-xs: 0.75rem;     /* 12px */
+  --text-sm: 0.875rem;    /* 14px */
+  --text-base: 1rem;      /* 16px */
+  --text-lg: 1.125rem;    /* 18px */
+  --text-xl: 1.25rem;     /* 20px */
+  --text-2xl: 1.5rem;     /* 24px */
+  --text-3xl: 1.875rem;   /* 30px */
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --line-height-tight: 1.25;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.65;
+
+  /* Espaciado (escala base 4px) */
+  --space-1: 0.25rem;   /* 4px */
+  --space-2: 0.5rem;    /* 8px */
+  --space-3: 0.75rem;   /* 12px */
+  --space-4: 1rem;      /* 16px */
+  --space-5: 1.25rem;   /* 20px */
+  --space-6: 1.5rem;    /* 24px */
+  --space-8: 2rem;      /* 32px */
+  --space-10: 2.5rem;   /* 40px */
+  --space-12: 3rem;     /* 48px */
+  --space-16: 4rem;     /* 64px */
+
+  /* Radios */
+  --radius-sm: 0.375rem;  /* 6px */
+  --radius-md: 0.5rem;    /* 8px */
+  --radius-lg: 0.75rem;   /* 12px */
+  --radius-xl: 1rem;      /* 16px */
+  --radius-full: 9999px;
+
+  /* Sombras */
+  --shadow-xs: 0 1px 2px rgba(22, 36, 43, 0.05);
+  --shadow-sm: 0 2px 6px rgba(22, 36, 43, 0.06);
+  --shadow-md: 0 6px 18px rgba(22, 36, 43, 0.08);
+  --shadow-lg: 0 14px 36px rgba(22, 36, 43, 0.14);
+
+  /* Layout */
+  --container-max: 75rem;  /* 1200px */
+  --header-height: 4rem;   /* 64px */
+
+  /* Z-index */
+  --z-header: 20;
+  --z-dropdown: 30;
+  --z-modal: 50;
+  --z-toast: 60;
+
+  /* Transiciones */
+  --transition-fast: 150ms ease;
+  --transition-base: 220ms ease;
+}

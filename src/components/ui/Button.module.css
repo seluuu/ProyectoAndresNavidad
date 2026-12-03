@@ -1,0 +1,113 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font-weight: var(--font-weight-medium);
+  line-height: 1;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast),
+    box-shadow var(--transition-fast);
+  white-space: nowrap;
+  user-select: none;
+}
+
+.button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Tamaños */
+.sizeSm {
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--text-sm);
+  min-height: 2rem;
+}
+
+.sizeMd {
+  padding: var(--space-3) var(--space-4);
+  font-size: var(--text-sm);
+  min-height: 2.5rem;
+}
+
+.sizeLg {
+  padding: var(--space-3) var(--space-6);
+  font-size: var(--text-base);
+  min-height: 3rem;
+}
+
+/* Variantes */
+.variantPrimary {
+  background-color: var(--color-primary);
+  color: var(--color-text-inverse);
+}
+
+.variantPrimary:hover:not(:disabled) {
+  background-color: var(--color-primary-hover);
+}
+
+.variantPrimary:active:not(:disabled) {
+  background-color: var(--color-primary-active);
+}
+
+.variantSecondary {
+  background-color: var(--color-secondary);
+  color: var(--color-text-inverse);
+}
+
+.variantSecondary:hover:not(:disabled) {
+  background-color: var(--color-secondary-hover);
+}
+
+.variantOutline {
+  background-color: var(--color-surface);
+  color: var(--color-primary);
+  border-color: var(--color-primary-border);
+}
+
+.variantOutline:hover:not(:disabled) {
+  background-color: var(--color-primary-soft);
+  border-color: var(--color-primary);
+}
+
+.variantGhost {
+  background-color: transparent;
+  color: var(--color-text-secondary);
+}
+
+.variantGhost:hover:not(:disabled) {
+  background-color: var(--color-surface-subtle);
+  color: var(--color-text);
+}
+
+.variantDanger {
+  background-color: var(--color-danger);
+  color: var(--color-text-inverse);
+}
+
+.variantDanger:hover:not(:disabled) {
+  background-color: var(--color-danger-hover);
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.spinner {
+  width: 1em;
+  height: 1em;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: var(--radius-full);
+  animation: buttonSpin 0.65s linear infinite;
+}
+
+@keyframes buttonSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
