@@ -1,5 +1,7 @@
 export const APP_NAME = 'SaludCitas'
 
+export const ADMIN_USERNAME = 'admin'
+
 export const ROUTES = {
   HOME: '/',
   LOGIN: '/login',
@@ -11,6 +13,18 @@ export const ROUTES = {
   PROFILE: '/perfil',
   ADMIN_CENTERS: '/admin/centros',
   ADMIN_APPOINTMENTS: '/admin/citas',
+}
+
+export const API_ENDPOINTS = {
+  LOGIN: '/login',
+  REGISTER: '/register',
+  PROFILE: '/profile',
+  CENTERS: '/centers',
+  DATE_CREATE: '/date/create',
+  DATE_DELETE: '/date/delete',
+  DATE_GET_BY_DAY: '/date/getByDay',
+  DATE_GET_BY_USER: '/date/getByUser',
+  DATES: '/dates',
 }
 
 export const SCHEDULE_CONFIG = {
